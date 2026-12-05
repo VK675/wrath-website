@@ -342,6 +342,9 @@ a { color: var(--gold); }
 }
 .footer-logo { width: 160px; height: auto; margin: 0 auto 1.4rem; opacity: .85; }
 .footer p { margin: .3rem 0; }
+.qr { margin: 2.2rem auto 0; }
+.qr img { display: block; margin: 0 auto .7rem; width: 132px; height: 132px; border-radius: 4px; box-shadow: 0 0 30px rgba(192, 0, 0, .25); }
+.qr figcaption { font: .65rem var(--pixel); letter-spacing: .15em; text-transform: uppercase; color: var(--ash); }
 
 /* ================= RESPONSIVE ================= */
 @media (max-width: 980px) {
