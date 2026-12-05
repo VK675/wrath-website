@@ -245,6 +245,12 @@ a { color: var(--gold); }
 .boss[data-phase="2"] .boss-art img.p2 { opacity: 1; }
 .boss[data-phase="2"] .boss-art img.p1 { opacity: 0; transition: opacity 1.2s; }
 .boss[data-phase="2"] .boss-glow { background: radial-gradient(rgba(192, 0, 40, .45), transparent 65%); }
+/* Act IV: the colossus in black ink */
+.boss-art img.p3 { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s; filter: grayscale(1) contrast(1.9) brightness(1.15); }
+.boss[data-phase="3"] .boss-art img.p3 { opacity: 1; }
+.boss[data-phase="3"] .boss-art img.p1 { opacity: 0; transition: opacity 1.2s; }
+.boss[data-phase="3"] .boss-glow { background: radial-gradient(rgba(240, 236, 228, .22), transparent 65%); }
+.boss[data-phase="3"] .phase-tabs button[aria-selected="true"] { color: #f4efe6; border-color: #f4efe6; background: rgba(244, 239, 230, .08); }
 
 .phase-tabs { display: flex; gap: .5rem; margin-bottom: 1.8rem; }
 .phase-tabs button {
@@ -265,6 +271,8 @@ a { color: var(--gold); }
 
 /* ================= COMBAT ================= */
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; margin-top: 3rem; }
+.cards.acts { grid-template-columns: repeat(5, 1fr); margin-top: 0; }
+.card:nth-child(5) { transition-delay: .32s; }
 .card {
   position: relative; padding: 2.2rem 1.6rem 1.8rem;
   background: linear-gradient(160deg, var(--crypt), var(--night));
@@ -319,6 +327,13 @@ a { color: var(--gold); }
   border-left: 4px solid var(--bone); border-right: 4px solid var(--bone);
 }
 
+/* controls */
+.controls { margin-top: 4rem; text-align: center; }
+.controls dl { margin: 0 auto 1rem; max-width: 900px; display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+.controls dl div { padding: .9rem .6rem; border: 1px solid rgba(233, 220, 198, .1); }
+.controls dt { font: .8rem var(--pixel); letter-spacing: .12em; color: var(--blood); margin-bottom: .35rem; }
+.controls dd { margin: 0; color: #c2b3a2; font-size: .98rem; }
+
 /* ================= FOOTER ================= */
 .footer {
   text-align: center; padding: 5rem 1.5rem 4rem; color: var(--ash); font-size: 1rem;
@@ -334,7 +349,8 @@ a { color: var(--gold); }
   .nav { justify-content: space-between; padding: .9rem 1.2rem; }
   .sword-grid, .boss { grid-template-columns: 1fr; gap: 2.5rem; }
   .sword-art img { height: 420px; }
-  .cards { grid-template-columns: 1fr 1fr; }
+  .cards, .cards.acts { grid-template-columns: 1fr 1fr; }
+  .controls dl { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 600px) {
   body { font-size: 1.08rem; }
@@ -342,7 +358,8 @@ a { color: var(--gold); }
   .scripture { padding: 2.2rem 1.5rem; font-size: 1.15rem; }
   .relics li { grid-template-columns: 2.8rem 1fr; }
   .relics li span { grid-column: 2; }
-  .cards { grid-template-columns: 1fr; }
+  .cards, .cards.acts { grid-template-columns: 1fr; }
+  .phase-tabs { flex-direction: column; }
   .track { gap: 1rem; padding: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -20,6 +20,7 @@
   <a href="#top" class="nav-logo" aria-label="WRATH, back to top"><img src="img/logo.webp" alt="WRATH"></a>
   <nav>
     <a href="#descent">The Descent</a>
+    <a href="#journey">The Journey</a>
     <a href="#sword">The Sword</a>
     <a href="#fallen">The First Fallen</a>
     <a href="#combat">Combat</a>
@@ -42,7 +43,7 @@
         <span class="btn btn-blood is-disabled" aria-disabled="true">Download <small>coming soon</small></span>
         <a class="btn btn-ghost" href="https://github.com/EduhxH/WRATH" target="_blank" rel="noopener">View the source</a>
       </div>
-      <p class="hero-meta">Made in 3 days for a game jam &middot; Unity 6 &middot; PS1 style</p>
+      <p class="hero-meta">Made in 3 days for a game jam &middot; Unity 6 &middot; PS1 style &middot; four acts and an epilogue</p>
     </div>
     <a href="#descent" class="scroll-cue" aria-label="Scroll down"><span></span></a>
   </section>
@@ -58,6 +59,20 @@
       <p>Now he descends, circle by circle. Every angel he cuts down leaves a relic burning in the blade. The sword grows stronger. So does the voice that guides him.</p>
       <p class="whisper">No one told him who pushed them.</p>
     </article>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="section journey" id="journey">
+    <div class="divider" aria-hidden="true"><span>&#10016;</span></div>
+    <h2>The Journey</h2>
+    <p class="sub">Four acts and an epilogue, one fallen angel</p>
+    <div class="cards acts">
+      <article class="card reveal"><span class="card-num">Act I</span><h3>The Gate</h3><p>Ruins at the gate of hell. A light leads you to the altar, where the Sword of Eden waits. Then the well, and your reflection reaches up and pulls you under.</p></article>
+      <article class="card reveal"><span class="card-num">Act II</span><h3>Limbo</h3><p>A sanctuary of marble and falling water. The First Fallen descends. Break half its grace and the floor shatters beneath you.</p></article>
+      <article class="card reveal"><span class="card-num">Act III</span><h3>Run for Your Life</h3><p>A marble road builds itself ahead of you and collapses behind. The angel is always right behind you, throwing columns and opening the floor.</p></article>
+      <article class="card reveal"><span class="card-num">Act IV</span><h3>Up Is Down</h3><p>A world of white paper and black ink. The angel becomes a colossus. Climb its spiral, hold on when the corridor turns over, climb the fur of its arm, then drive the sword into its forehead.</p></article>
+      <article class="card reveal"><span class="card-num">Epilogue</span><h3>The Valley</h3><p>A black hole swallows everything. You wake in a quiet valley at sunset. No weapons, no enemies. Just water, wind and birds.</p></article>
+    </div>
   </section>
 
   <!-- ============ SWORD ============ -->
@@ -90,27 +105,35 @@
   <section class="section fallen" id="fallen">
     <div class="divider" aria-hidden="true"><span>&#10016;</span></div>
     <h2>The First Fallen</h2>
-    <p class="sub">Guardian of Limbo &middot; 3500 HP &middot; two phases &middot; speaks a tongue no man can read</p>
+    <p class="sub">Guardian of Limbo &middot; 3500 HP &middot; three forms &middot; in Limbo it speaks a tongue no man can read; later, it speaks to you</p>
     <div class="boss" data-phase="1">
       <div class="boss-art reveal">
         <div class="boss-glow"></div>
         <img src="img/angel.webp" alt="The First Fallen: a winged angel in white and gold armour with a halo and a faceless black visor" loading="lazy" class="p1">
         <img src="img/angel_phase2.webp" alt="" aria-hidden="true" loading="lazy" class="p2">
+        <img src="img/angel.webp" alt="" aria-hidden="true" loading="lazy" class="p3">
       </div>
       <div class="boss-info reveal">
         <div class="phase-tabs" role="tablist">
-          <button role="tab" aria-selected="true" data-phase="1">Phase I <small>Grace</small></button>
-          <button role="tab" aria-selected="false" data-phase="2">Phase II <small>The halo cracks</small></button>
+          <button role="tab" aria-selected="true" data-phase="1">Act II <small>Grace</small></button>
+          <button role="tab" aria-selected="false" data-phase="2">Act III <small>The hunt</small></button>
+          <button role="tab" aria-selected="false" data-phase="3">Act IV <small>The colossus</small></button>
         </div>
         <ul class="attacks" data-for="1">
           <li><h3>Golden Feather Rain</h3><p>Glowing feather-blades fired in a fan or a spiral. Parry them back.</p></li>
           <li><h3>Pillars of Light</h3><p>Circles fill on the floor, then a beam falls from the sky. They chase, scatter and close in rings.</p></li>
           <li><h3>Celestial Dash</h3><p>It aims its sword and charges in a line of fire. Parry the charge to stun it: <span class="pix">GRACE REVOKED</span></p></li>
+          <li><h3>Column Volley</h3><p>It teleports beside a column and fires three volleys of corrupted light. Hide behind another column. Its halo is the weak point.</p></li>
         </ul>
         <ul class="attacks" data-for="2" hidden>
-          <li><h3>Flaming Blade Combo</h3><p>Two cuts and an overhead strike that sends a shockwave along the floor. Jump it, or parry each wind-up.</p></li>
-          <li><h3>Halo Nova</h3><p>It folds its wings, rises and releases rings of energy. Jump over them or dash through.</p></li>
-          <li><h3>Divine Judgement</h3><p>It turns invulnerable and charges an orb of light. Hide in the shadows of the pillars, or shatter the four crystals: <span class="pix">JUDGEMENT DENIED</span></p></li>
+          <li><h3>Reality Shatters</h3><p>At half its life it screams and flies away. The arena floor cracks and falls, and you fall with it.</p></li>
+          <li><h3>The Road Collapses</h3><p>It stays a few metres behind you and destroys the road behind it. Every mistake brings it closer.</p></li>
+          <li><h3>Summoned Ruin</h3><p>Columns fall across the lanes, holes open and the floor rises like a step. Each one glows ember red about four seconds before it hits. Jump, slide or dash.</p></li>
+        </ul>
+        <ul class="attacks" data-for="3" hidden>
+          <li><h3>Sweep and Slam</h3><p>Its giant hand sweeps the spiral and slams down. Jump over the hand and get out of its ink shadow.</p></li>
+          <li><h3>Up Is Down</h3><p>It grabs the corridor and turns it upside down. Hold <span class="pix">SHIFT</span> until it lets go. Let go and you fall.</p></li>
+          <li><h3>The Impale</h3><p>It lifts you to its face. Leap with <span class="pix">SPACE</span>, drive the sword into its forehead, then mash the right mouse button.</p></li>
         </ul>
       </div>
     </div>
@@ -138,28 +161,47 @@
       </ol>
       <p class="note">Switch weapons between kills for the <span class="pix">ADAPTED</span> bonus.</p>
     </div>
+    <div class="controls reveal" aria-label="Controls">
+      <p class="ranks-title">Controls</p>
+      <dl>
+        <div><dt>WASD</dt><dd>Move</dd></div>
+        <div><dt>Space</dt><dd>Jump, 3 wall jumps</dd></div>
+        <div><dt>Shift</dt><dd>Dash &middot; grab in Act IV</dd></div>
+        <div><dt>Ctrl / C</dt><dd>Slide &middot; slam in the air</dd></div>
+        <div><dt>LMB</dt><dd>Fire &middot; strike</dd></div>
+        <div><dt>RMB</dt><dd>Alt fire &middot; hold to thrust</dd></div>
+        <div><dt>F</dt><dd>Parry</dd></div>
+        <div><dt>1&ndash;4</dt><dd>Weapons</dd></div>
+      </dl>
+      <p class="note">Gamepad works too.</p>
+    </div>
   </section>
 
   <!-- ============ SOUNDTRACK ============ -->
   <section class="section soundtrack" id="soundtrack">
     <div class="divider" aria-hidden="true"><span>&#10016;</span></div>
     <h2>Soundtrack</h2>
-    <p class="sub">Original music, all in A minor, written for the game</p>
+    <p class="sub">Original music written for the game, in A minor and A Phrygian</p>
     <ul class="tracks">
       <li class="track" data-src="audio/music_sad.ogg">
         <button class="play" aria-label="Play Limbo"><i></i></button>
-        <div class="track-body"><h3>Limbo</h3><p>Main menu &middot; drone, organ, bells</p><div class="bar"><span></span></div></div>
+        <div class="track-body"><h3>Limbo</h3><p>Title screen &middot; drone, organ, bells</p><div class="bar"><span></span></div></div>
         <time>0:43</time>
       </li>
       <li class="track" data-src="audio/music_industrial.ogg">
         <button class="play" aria-label="Play Iron Liturgy"><i></i></button>
-        <div class="track-body"><h3>Iron Liturgy</h3><p>Phase I &middot; dark industrial, 128 BPM</p><div class="bar"><span></span></div></div>
+        <div class="track-body"><h3>Iron Liturgy</h3><p>Act II fight &middot; Act III chase &middot; dark industrial, 128 BPM</p><div class="bar"><span></span></div></div>
         <time>0:30</time>
       </li>
       <li class="track" data-src="audio/music_epic.ogg">
         <button class="play" aria-label="Play The Halo Breaks"><i></i></button>
-        <div class="track-body"><h3>The Halo Breaks</h3><p>Phase II &middot; strings, taiko, brass</p><div class="bar"><span></span></div></div>
+        <div class="track-body"><h3>The Halo Breaks</h3><p>Act IV, the colossus wakes &middot; strings, taiko, brass</p><div class="bar"><span></span></div></div>
         <time>0:32</time>
+      </li>
+      <li class="track" data-src="audio/music_wrath.ogg">
+        <button class="play" aria-label="Play Wrath"><i></i></button>
+        <div class="track-body"><h3>Wrath</h3><p>Act IV, the final climb &middot; choir, fast piano, deep bass</p><div class="bar"><span></span></div></div>
+        <time>0:27</time>
       </li>
     </ul>
   </section>
